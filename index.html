@@ -37,9 +37,20 @@
       border-radius: 12px;
       padding: 28px;
       text-align: center;
+      margin-bottom: 28px;
     }
     .pricing h2 { margin-top: 0; color: #0f172a; }
     .price-tag { font-size: 28px; font-weight: 800; color: #2563eb; margin: 8px 0; }
+    .legal-section {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    .legal-section h2 { margin: 0 0 10px; font-size: 18px; color: #0f172a; }
+    .legal-section p, .legal-section li { color: #475569; font-size: 14.5px; }
+    .legal-section ul { margin: 8px 0 0; padding-left: 20px; }
     footer {
       text-align: center;
       color: #64748b;
@@ -59,7 +70,7 @@
     <div class="grid">
       <div class="card">
         <h3>6 Major AI Platforms</h3>
-        <p>Works seamlessly across ChatGPT, Claude, Google Gemini, DeepSeek, Kimi, and Doubao from a single lightweight extension.</p>
+        <p>Works seamlessly across ChatGPT, Claude, Google Gemini, DeepSeek, Kimi, and Doubao from a single lightweight browser extension.</p>
       </div>
       <div class="card">
         <h3>100% Local &amp; Private</h3>
@@ -71,18 +82,45 @@
       </div>
     </div>
 
-    <div class="pricing">
+    <div class="pricing" id="pricing">
       <h2>Simple, Transparent Pricing</h2>
       <p><strong>Free Plan:</strong> Unlimited Markdown (.md) exports forever + 2 free PDF/Word exports per day.</p>
-      <div class="price-tag">$9.9 One-Time Pro Key</div>
-      <p style="color:#475569;font-size:14.5px;">No monthly subscription. Pay once to unlock unlimited clean PDF &amp; Word (.doc) exports.</p>
+      <div class="price-tag">$9.90 One-Time Pro Key</div>
+      <p style="color:#475569;font-size:14.5px;">No monthly subscription. Pay once to unlock unlimited clean PDF &amp; Word (.doc) exports on up to 2 devices.</p>
     </div>
+
+    <section class="legal-section" id="refund">
+      <h2>Refund Policy</h2>
+      <p>We offer a <strong>14-day hassle-free refund guarantee</strong> on all Pro License purchases. If AI Chat Exporter Pro does not work as expected on your browser or you are not satisfied for any reason, simply email us within 14 days of purchase with your order number and we will issue a full refund.</p>
+    </section>
+
+    <section class="legal-section" id="terms">
+      <h2>Terms of Service</h2>
+      <ul>
+        <li><strong>License Grant:</strong> A Pro License Key grants a non-transferable, single-user license to activate unlimited PDF and Word exports on up to 2 personal browser installations.</li>
+        <li><strong>One-Time Payment:</strong> The $9.90 Pro Key is a one-time purchase with no recurring subscription fees.</li>
+        <li><strong>Independent Tool:</strong> AI Chat Exporter Pro is an independent browser extension developed by BriefTools Studio and is not affiliated with or endorsed by OpenAI, Anthropic, Google, DeepSeek, Moonshot AI, or ByteDance.</li>
+        <li><strong>Updates &amp; Support:</strong> We actively maintain compatibility with supported AI chat web interfaces as platforms evolve.</li>
+      </ul>
+    </section>
+
+    <section class="legal-section" id="contact">
+      <h2>Contact &amp; Support</h2>
+      <p>Publisher: <strong>BriefTools Studio</strong></p>
+      <p>Support Email: <a href="mailto:zywang_inst@163.com">zywang_inst@163.com</a> (Response within 24–48 hours)</p>
+    </section>
   </main>
 
   <footer>
     <a href="./privacy.html">Privacy Policy</a>
     <span>·</span>
-    <span>AI Chat Exporter Pro</span>
+    <a href="#refund">Refund Policy</a>
+    <span>·</span>
+    <a href="#terms">Terms of Service</a>
+    <span>·</span>
+    <a href="#contact">Contact</a>
+    <span>·</span>
+    <span>© 2026 BriefTools Studio</span>
   </footer>
 </body>
 </html>
